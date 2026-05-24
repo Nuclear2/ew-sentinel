@@ -1,0 +1,26 @@
+{
+  "name": "Coastal Defense Suppression",
+  "description": "Suppress coastal defense radar network to enable amphibious operations. Mixed threat environment with naval and land-based emitters.",
+  "area": {
+    "center": [25.0, 121.5],
+    "radius_km": 60
+  },
+  "emitters": [
+    { "type": "SA-10", "count": 2, "mode": "search", "location_spread_km": 15 },
+    { "type": "SA-22", "count": 3, "mode": "track", "location_spread_km": 20 },
+    { "type": "SSR-POSITIV", "count": 2, "mode": "rotating_search", "location_spread_km": 30 },
+    { "type": "FCR-TOMBSTONE", "count": 1, "mode": "track", "location_spread_km": 10 },
+    { "type": "EWR-P18", "count": 3, "mode": "rotating_search", "location_spread_km": 40 },
+    { "type": "AAA-ZSU23", "count": 5, "mode": "search", "location_spread_km": 8 },
+    { "type": "SA-17", "count": 2, "mode": "search", "location_spread_km": 18 }
+  ],
+  "friendly_aircraft": [
+    { "callsign": "STRIKE-1", "type": "F15EX", "position": [24.0, 120.0, 28000] },
+    { "callsign": "STRIKE-2", "type": "F15EX", "position": [24.0, 120.2, 28000] },
+    { "callsign": "GROWLER-1", "type": "F18G", "position": [23.8, 119.5, 25000] },
+    { "callsign": "GROWLER-2", "type": "F18G", "position": [23.8, 119.7, 25000] },
+    { "callsign": "REAPER-1", "type": "Uav", "position": [24.5, 120.5, 40000] }
+  ],
+  "max_cycles": 10,
+  "cycle_duration_sim_minutes": 18.0
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Contested Airspace - IADS Penetration",
+  "description": "Penetrate integrated air defense system with EW support. Detect threats, generate countermeasures, and deploy to strike package in real-time.",
+  "area": {
+    "center": [36.2, 127.5],
+    "radius_km": 80
+  },
+  "emitters": [
+    { "type": "SA-20", "count": 2, "mode": "search", "location_spread_km": 20 },
+    { "type": "SA-6", "count": 3, "mode": "track", "location_spread_km": 30 },
+    { "type": "SA-11", "count": 2, "mode": "search", "location_spread_km": 25 },
+    { "type": "EWR-P18", "count": 2, "mode": "rotating_search", "location_spread_km": 50 },
+    { "type": "EWR-55ZH6", "count": 1, "mode": "rotating_search", "location_spread_km": 40 },
+    { "type": "AAA-ZSU23", "count": 4, "mode": "search", "location_spread_km": 10 },
+    { "type": "SA-15", "count": 2, "mode": "track", "location_spread_km": 15 },
+    { "type": "UNKNOWN-X", "count": 1, "mode": "agile", "location_spread_km": 5 }
+  ],
+  "friendly_aircraft": [
+    { "callsign": "VIPER-1", "type": "F35", "position": [35.0, 126.0, 30000] },
+    { "callsign": "VIPER-2", "type": "F35", "position": [35.0, 126.2, 30000] },
+    { "callsign": "GROWLER-1", "type": "F18G", "position": [34.8, 125.5, 25000] },
+    { "callsign": "SHADOW-1", "type": "Uav", "position": [35.5, 126.5, 45000] }
+  ],
+  "max_cycles": 12,
+  "cycle_duration_sim_minutes": 15.0
+}
